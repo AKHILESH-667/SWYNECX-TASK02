@@ -1,0 +1,3 @@
+dispatch_position,shipment_id,zone,weight,priority,vehicle_capacity,original_row
+1,TEST-D1,A,5,high,50,1
+2,TEST-D2,C,7,medium,50,3

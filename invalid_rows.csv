@@ -1,0 +1,7 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+TEST-001,A,5,low,50
+TEST-002,B,7,urgent,60
+TEST-003,C,90,high,40
+TEST-004,A,-3,medium,30
+TEST-005,B,abc,medium,30
+TEST-006,C,4,high,45

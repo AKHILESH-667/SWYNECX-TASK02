@@ -1,0 +1,15 @@
+Rows read: 9 | Valid: 9 | Rejected: 0
+Cross-check: PASS (priority_queue and 3x queue give the same order)
+
+Pos  Shipment       Zone  Weight  Priority Capacity
+1    TEST-R7        A     7       high     20
+2    TEST-R8        B     8       high     20
+3    TEST-R9        C     9       high     20
+4    TEST-R4        B     4       medium   20
+5    TEST-R5        C     5       medium   20
+6    TEST-R6        C     6       medium   20
+7    TEST-R1        A     1       low      20
+8    TEST-R2        A     2       low      20
+9    TEST-R3        B     3       low      20
+
+Saved: tests/out/T06.csv

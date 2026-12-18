@@ -1,0 +1,11 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: practice-data.csv (24 rows)","Exit 0; 24 rows output; order = all high, then medium, then low; equal priority keeps input order; both STL approaches agree","Exit 0; 24 rows output; matches independent awk/sort oracle: yes; first=SHIPMENT-0004, last=SHIPMENT-0012",PASS,"tests/logs/T01.log, tests/out/T01.csv"
+T02,"Empty input file (0 bytes)","Exit 2; message 'input file is empty'; no output file created","Exit 2; log: ERROR: input file is empty: tests/inputs/empty.csv; output file created: no",PASS,"tests/logs/T02.log"
+T03,"Missing input file (path does not exist)","Exit 2; message 'cannot open input file'","Exit 2; log: ERROR: cannot open input file: tests/inputs/does_not_exist.csv",PASS,"tests/logs/T03.log"
+T04,"Constraint violation: bad priority, weight>capacity, negative weight, non-numeric weight","Exit 0; 4 rows REJECTED with reasons (not silently fixed); only TEST-006 (high) then TEST-001 (low) output","Exit 0; rejected=4; output order: TEST-006 TEST-001 ",PASS,"tests/logs/T04.log"
+T05,"Mixed priorities with ties (FIFO inside same priority)","TEST-T2 TEST-T4 TEST-T6 TEST-T5 TEST-T7 TEST-T1 TEST-T3 ","TEST-T2 TEST-T4 TEST-T6 TEST-T5 TEST-T7 TEST-T1 TEST-T3 ",PASS,"tests/logs/T05.log, tests/out/T05.csv"
+T06,"Input in reverse order (low first, high last)","TEST-R7 TEST-R8 TEST-R9 TEST-R4 TEST-R5 TEST-R6 TEST-R1 TEST-R2 TEST-R3 ","TEST-R7 TEST-R8 TEST-R9 TEST-R4 TEST-R5 TEST-R6 TEST-R1 TEST-R2 TEST-R3 ",PASS,"tests/logs/T06.log, tests/out/T06.csv"
+T07,"Duplicate shipment_id","Exit 0; second TEST-D1 rejected; 2 rows output","Exit 0; duplicate rejections=1; rows output=2",PASS,"tests/logs/T07.log"
+T08,"Header only, no data rows","Exit 3; message 'no valid shipments to process'","Exit 3; log: ERROR: no valid shipments to process",PASS,"tests/logs/T08.log"
+T09,"Wrong column names in header","Exit 2; message 'header must be exactly ...'","Exit 2; log: ERROR: header must be exactly: shipment_id,zone,weight,priority,vehicle_capacity",PASS,"tests/logs/T09.log"
+T10,"Run program with no arguments","Exit 1; usage message","Exit 1; log: Usage: ./build/shipment_queue <input.csv> <output.csv>",PASS,"tests/logs/T10.log"

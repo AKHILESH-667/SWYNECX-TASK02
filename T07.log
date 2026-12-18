@@ -1,0 +1,9 @@
+Rows read: 3 | Valid: 2 | Rejected: 1
+REJECTED line 3: duplicate shipment_id TEST-D1
+Cross-check: PASS (priority_queue and 3x queue give the same order)
+
+Pos  Shipment       Zone  Weight  Priority Capacity
+1    TEST-D1        A     5       high     50
+2    TEST-D2        C     7       medium   50
+
+Saved: tests/out/T07.csv

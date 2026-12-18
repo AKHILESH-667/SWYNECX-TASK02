@@ -1,0 +1,12 @@
+Rows read: 6 | Valid: 2 | Rejected: 4
+REJECTED line 3: priority 'urgent' must be low, medium or high (TEST-002)
+REJECTED line 4: weight 90 is more than vehicle_capacity 40 (TEST-003)
+REJECTED line 5: weight '-3' must be a whole number > 0 (TEST-004)
+REJECTED line 6: weight 'abc' must be a whole number > 0 (TEST-005)
+Cross-check: PASS (priority_queue and 3x queue give the same order)
+
+Pos  Shipment       Zone  Weight  Priority Capacity
+1    TEST-006       C     4       high     45
+2    TEST-001       A     5       low      50
+
+Saved: tests/out/T04.csv

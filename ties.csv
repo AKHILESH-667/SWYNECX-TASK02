@@ -1,0 +1,8 @@
+shipment_id,zone,weight,priority,vehicle_capacity
+TEST-T1,A,5,low,50
+TEST-T2,B,6,high,50
+TEST-T3,C,7,low,50
+TEST-T4,A,8,high,50
+TEST-T5,B,9,medium,50
+TEST-T6,C,2,high,50
+TEST-T7,A,3,medium,50

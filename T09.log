@@ -1,0 +1,1 @@
+ERROR: header must be exactly: shipment_id,zone,weight,priority,vehicle_capacity

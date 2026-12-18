@@ -1,0 +1,30 @@
+Rows read: 24 | Valid: 24 | Rejected: 0
+Cross-check: PASS (priority_queue and 3x queue give the same order)
+
+Pos  Shipment       Zone  Weight  Priority Capacity
+1    SHIPMENT-0004  B     4       high     62
+2    SHIPMENT-0007  C     3       high     49
+3    SHIPMENT-0013  C     18      high     49
+4    SHIPMENT-0014  A     6       high     54
+5    SHIPMENT-0015  C     10      high     83
+6    SHIPMENT-0016  A     4       high     96
+7    SHIPMENT-0019  C     18      high     69
+8    SHIPMENT-0020  A     6       high     86
+9    SHIPMENT-0021  B     5       high     75
+10   SHIPMENT-0022  B     13      high     40
+11   SHIPMENT-0008  A     9       medium   68
+12   SHIPMENT-0010  A     19      medium   75
+13   SHIPMENT-0017  A     7       medium   65
+14   SHIPMENT-0018  B     10      medium   90
+15   SHIPMENT-0023  A     1       medium   50
+16   SHIPMENT-0024  C     2       medium   52
+17   SHIPMENT-0001  C     6       low      93
+18   SHIPMENT-0002  A     3       low      82
+19   SHIPMENT-0003  B     13      low      53
+20   SHIPMENT-0005  C     15      low      83
+21   SHIPMENT-0006  C     3       low      64
+22   SHIPMENT-0009  B     15      low      38
+23   SHIPMENT-0011  A     13      low      49
+24   SHIPMENT-0012  B     18      low      74
+
+Saved: tests/out/T01.csv
